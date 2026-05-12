@@ -1,0 +1,29 @@
+{
+    "$schema": "https://json.schemastore.org/package.json",
+    "private": true,
+    "type": "module",
+    "scripts": {
+        "build": "vite build",
+        "dev": "vite"
+    },
+    "devDependencies": {
+        "autoprefixer": "^10.4.0",
+        "axios": "^1.6.0",
+        "concurrently": "^8.2.0",
+        "laravel-echo": "^1.15.0",
+        "laravel-vite-plugin": "^0.8.0",
+        "postcss": "^8.4.0",
+        "pusher-js": "^8.0.0",
+        "tailwindcss": "^3.4.0",
+        "vite": "^4.5.0"
+    },
+    "dependencies": {
+        "@novu/js": "^3.15.0",
+        "@novu/notification-center": "^2.0.0",
+        "@novu/react": "^3.15.0",
+        "@vitejs/plugin-react": "^4.7.0",
+        "firebase": "^12.12.0",
+        "react": "^18.3.1",
+        "react-dom": "^18.3.1"
+    }
+}

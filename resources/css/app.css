@@ -1,0 +1,59 @@
+/* Custom styles for the application */
+/* Note: Tailwind CSS is not imported to avoid conflicts with Bootstrap */
+
+/* Custom styles for chat interface */
+.chat-container {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+}
+
+.chat-input {
+    flex-shrink: 0;
+}
+
+/* Ensure Bootstrap collapse functionality works */
+.collapse {
+    display: none;
+}
+
+.collapse.show {
+    display: block;
+}
+
+/* Custom styles for conversation items */
+.conversation-item {
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.conversation-item:hover {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.conversation-item.active {
+    background-color: rgba(93, 98, 180, 0.1);
+}
+
+/* Custom styles for message bubbles */
+.message-bubble {
+    max-width: 70%;
+    word-wrap: break-word;
+}
+
+.message-bubble.outgoing {
+    background-color: #5D62B4;
+    color: white;
+    margin-left: auto;
+}
+
+.message-bubble.incoming {
+    background-color: #f8f9fa;
+    color: #333;
+    margin-right: auto;
+}

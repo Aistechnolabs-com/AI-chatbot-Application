@@ -1,0 +1,262 @@
+/* Notification Bell Styles */
+.notification-dropdown {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.notification-item {
+    padding: 12px 16px;
+    border-bottom: 1px solid #f0f0f0;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    text-decoration: none;
+    display: block;
+    color: inherit;
+}
+
+.notification-item:hover {
+    background-color: #f8f9fa;
+}
+
+.notification-item.unread {
+    background-color: #f0f7ff;
+}
+
+.notification-item.unread:hover {
+    background-color: #e6f2ff;
+}
+
+.notification-icon {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+/* Ensure icons inside notification circles are visible */
+.notification-icon i {
+    font-size: 1.2rem;
+    line-height: 1;
+    display: inline-block;
+}
+
+.notification-icon .mdi {
+    font-size: 1.2rem;
+    line-height: 1;
+}
+
+/* WhatsApp Channel - Green */
+.notification-icon.whatsapp {
+    background-color: #25D366;
+    color: white;
+}
+
+/* Telegram Channel - Blue */
+.notification-icon.telegram {
+    background-color: #0088cc;
+    color: white;
+}
+
+/* Email Channel - Red */
+.notification-icon.email {
+    background-color: #EA4335;
+    color: white;
+}
+
+/* SMS Channel - Purple */
+.notification-icon.sms {
+    background-color: #9C27B0;
+    color: white;
+}
+
+/* Facebook Messenger - Blue */
+.notification-icon.facebook {
+    background-color: #0084FF;
+    color: white;
+}
+
+/* Instagram - Gradient (using fallback color) */
+.notification-icon.instagram {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    color: white;
+}
+
+/* Twitter/X - Black */
+.notification-icon.twitter {
+    background-color: #000000;
+    color: white;
+}
+
+/* Line - Green */
+.notification-icon.line {
+    background-color: #00B900;
+    color: white;
+}
+
+/* WeChat - Green */
+.notification-icon.wechat {
+    background-color: #09B83E;
+    color: white;
+}
+
+/* Viber - Purple */
+.notification-icon.viber {
+    background-color: #665CAC;
+    color: white;
+}
+
+/* Slack - Purple */
+.notification-icon.slack {
+    background-color: #4A154B;
+    color: white;
+}
+
+/* Discord - Indigo */
+.notification-icon.discord {
+    background-color: #5865F2;
+    color: white;
+}
+
+/* Default/Unknown Channel - Gray */
+.notification-icon.default {
+    background-color: #6c757d;
+    color: white;
+}
+
+.notification-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.notification-title {
+    font-weight: 600;
+    font-size: 0.9rem;
+    margin-bottom: 4px;
+    color: #333;
+}
+
+.notification-text {
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 4px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.notification-meta {
+    font-size: 0.75rem;
+    color: #999;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.notification-channel-badge {
+    display: inline-block;
+    padding: 2px 6px;
+    border-radius: 3px;
+    font-size: 0.7rem;
+    font-weight: 500;
+}
+
+.unread-indicator {
+    width: 8px;
+    height: 8px;
+    background-color: #007bff;
+    border-radius: 50%;
+    flex-shrink: 0;
+}
+
+#notificationBadge {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    min-width: 30px;
+    height: 18px;
+    border-radius: 9px;
+    background-color: #dc3545;
+    color: white;
+    font-size: 0.7rem;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 5px;
+}
+
+.count-indicator {
+    position: relative;
+}
+
+/* Novu Unread Badge - Overlay on Novu Inbox Bell */
+.novu-unread-badge {
+    position: absolute;
+    top: -2px;
+    right: -8px;
+    min-width: 18px;
+    height: 18px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #ff4757 0%, #ff6b81 100%);
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 800;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 4px;
+    z-index: 1000;
+    pointer-events: none;
+    box-shadow: 0 2px 5px rgba(255, 71, 87, 0.4);
+    border: 2px solid #ffffff;
+    line-height: 1;
+    animation: novuBadgePop 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    white-space: nowrap;
+    letter-spacing: -0.5px;
+}
+
+@keyframes novuBadgePop {
+    0% {
+        transform: scale(0);
+        opacity: 0;
+    }
+
+    60% {
+        transform: scale(1.2);
+    }
+
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+.novu-unread-badge.pulse {
+    animation: novuBadgePulse 2s ease-in-out infinite;
+}
+
+@keyframes novuBadgePulse {
+
+    0%,
+    100% {
+        box-shadow: 0 2px 6px rgba(255, 71, 87, 0.45);
+    }
+
+    50% {
+        box-shadow: 0 2px 12px rgba(255, 71, 87, 0.7);
+    }
+}
+
+@media (max-width: 768px) {
+    .novu-unread-badge {
+        top: 4px;
+        right: -2px;
+        min-width: 18px;
+        height: 18px;
+        font-size: 0.65rem;
+        border-width: 1.5px;
+    }
+}
